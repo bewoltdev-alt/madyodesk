@@ -270,10 +270,10 @@ webrtc-util = { git = "https://github.com/rustdesk-org/webrtc", rev = "e4e17990e
 webrtc-sctp = { git = "https://github.com/rustdesk-org/webrtc", rev = "e4e17990ea8342192d7164d3a8cadc48ef083d5b" }
 
 [package.metadata.winres]
-LegalCopyright = "Copyright © 2026 Purslane Tech Pte. Ltd. All rights reserved."
-ProductName = "RustDesk"
-FileDescription = "RustDesk Remote Desktop"
-OriginalFilename = "rustdesk.exe"
+LegalCopyright = "Copyright © 2026 bewolt.dev. All rights reserved."
+ProductName = "MadyoDesk"
+FileDescription = "MadyoDesk Remote Desktop"
+OriginalFilename = "MadyoDesk.exe"
 
 [target.'cfg(target_os="windows")'.build-dependencies]
 winres = "0.1"
